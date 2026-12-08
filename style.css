@@ -1,0 +1,294 @@
+* {
+  box-sizing: border-box;
+  font-family: Tahoma, sans-serif;
+}
+body {
+  background: #fff7ed;
+  margin: 0;
+  padding: 15px;
+  color: #333;
+}
+.container {
+  max-width: 600px;
+  margin: auto;
+  background: white;
+  padding: 18px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.top-header h1 {
+  color: #ea580c;
+  font-size: 22px;
+  margin: 0;
+}
+.bell-btn {
+  width: 45px;
+  height: 45px;
+  font-size: 22px;
+  background: #fef3c7;
+  border-radius: 50%;
+  position: relative;
+  margin: 0;
+  padding: 0;
+  border: none;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.bell-dot {
+  position: absolute;
+  top: 5px;
+  left: 8px;
+  width: 12px;
+  height: 12px;
+  background: red;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+h2 {
+  color: #ea580c;
+  font-size: 18px;
+  border-bottom: 2px solid #fed7aa;
+  padding-bottom: 5px;
+  margin-top: 25px;
+}
+.hadees-box {
+  background: #fef3c7;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  margin-top: 15px;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+.hadees-heading {
+  color: #9a3412;
+  font-size: 17px;
+}
+.hadees-language {
+  margin: 13px 0 4px;
+  color: #9a3412;
+  font-weight: bold;
+  font-size: 14px;
+}
+.hadees-arabic {
+  direction: rtl;
+  font-size: 21px;
+  line-height: 2.1;
+  font-family: "Traditional Arabic", "Noto Naskh Arabic", Tahoma, serif;
+}
+.hadees-urdu {
+  direction: rtl;
+  font-size: 17px;
+}
+.hadees-english {
+  direction: ltr;
+  text-align: left;
+  font-size: 15px;
+}
+.hadees-reference {
+  display: block;
+  margin-top: 5px;
+  font-size: 13px;
+  color: #7c2d12;
+  font-weight: bold;
+}
+.hadees-status {
+  font-size: 13px;
+  color: #7c2d12;
+  margin-top: 10px;
+}
+.streak-box {
+  background: #dcfce7;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #166534;
+}
+.top-box {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+.top-box > div {
+  flex: 1;
+  min-width: 120px;
+}
+label {
+  font-weight: bold;
+  font-size: 14px;
+  display: block;
+  margin-bottom: 5px;
+}
+input[type="date"], input[type="text"], input[type="number"], textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+}
+textarea {
+  min-height: 70px;
+  resize: vertical;
+}
+.check-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #fff7ed;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+}
+.check-item input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: #ea580c;
+  flex-shrink: 0;
+}
+.check-item span {
+  flex: 1;
+  font-size: 17px;
+}
+.check-item select {
+  padding: 5px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  max-width: 120px;
+}
+.progress-box {
+  background: #fef3c7;
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 20px;
+}
+.progress {
+  background: #e5e7eb;
+  height: 12px;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 10px 0;
+}
+#progressBar {
+  background: #ea580c;
+  height: 100%;
+  width: 0%;
+  transition: 0.3s;
+}
+#stars {
+  font-size: 26px;
+  color: #f59e0b;
+}
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+  outline: 3px solid #fdba74;
+  outline-offset: 2px;
+}
+.btn-green { background: #16a34a; color: white; }
+.btn-orange { background: #ea580c; color: white; }
+.btn-red { background: #ef4444; color: white; }
+.btn-purple { background: #7c3aed; color: white; }
+#output {
+  width: 100%;
+  min-height: 180px;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+.custom-add {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+.custom-add input { min-width: 0; }
+.custom-add .add-button {
+  width: 80px;
+  margin: 0;
+  flex-shrink: 0;
+}
+.credit-box {
+  text-align: center;
+  margin-top: 25px;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+}
+.credit-box p {
+  font-size: 15px;
+  font-weight: bold;
+  color: #555;
+  margin-bottom: 10px;
+}
+.btn-blue {
+  display: block;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+}
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 999;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+  overflow-y: auto;
+}
+.modal-box {
+  background: white;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 15px;
+  padding: 18px;
+  margin-top: 30px;
+}
+.new-item {
+  background: #fff7ed;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.close-btn {
+  background: #e5e7eb;
+  color: #333;
+}
+.friday-section { display: none; }
+.suggest-heading { margin-top: 20px; }
+.suggest-description { font-size: 14px; }
+.suggest-name { margin-top: 8px; }
+
+@media (max-width: 420px) {
+  body { padding: 8px; }
+  .container { padding: 13px; }
+  .top-header h1 { font-size: 19px; }
+  .check-item span { font-size: 15px; }
+  .check-item select { max-width: 108px; font-size: 12px; }
+  .hadees-arabic { font-size: 19px; }
+}

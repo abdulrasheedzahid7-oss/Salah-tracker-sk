@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ea580c">
+<title>روزانہ دینی معمول</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="top-header">
+    <h1>🟠 روزانہ دینی معمول</h1>
+    <button class="bell-btn" onclick="openWhatsNew()" aria-label="نئی اپڈیٹس">🔔<span class="bell-dot" id="bellDot"></span></button>
+  </div>
+
+  <!-- حدیث اب انٹرنیٹ سے حاصل ہوتی ہے -->
+  <section id="hadeesBox" class="hadees-box" aria-live="polite">
+    <b>📖 حدیث لوڈ ہو رہی ہے...</b>
+    <p>براہِ کرم انٹرنیٹ کنکشن چیک کریں۔</p>
+  </section>
+
+  <div id="streakBox" class="streak-box">🔥 مسلسل دن: 0</div>
+
+  <div class="top-box">
+    <div><label for="date">📅 تاریخ</label><input type="date" id="date"></div>
+    <div><label for="weekday">📆 دن</label><input type="text" id="weekday" readonly></div>
+    <div><label for="day">دن نمبر</label><input type="number" id="day" value="1"></div>
+  </div>
+
+  <h2>🟠 فرائض / نمازیں</h2><div id="prayers"></div>
+  <h2>🌅 صبح کے معمولات</h2><div id="morning"></div>
+  <h2>🌙 رات کے معمولات</h2><div id="night"></div>
+  <div id="friday" class="friday-section"><h2>🕌 جمعہ کے معمولات</h2></div>
+  <h2>✨ اضافی نیکیاں</h2><div id="extra"></div>
+  <h2>➕ اپنا معمول شامل کریں</h2><div id="custom"></div>
+  <div class="custom-add">
+    <input type="text" id="customText" placeholder="نیا معمول لکھیں..." aria-label="نیا معمول">
+    <button class="btn-orange add-button" onclick="addCustom()">شامل</button>
+  </div>
+
+  <div class="progress-box">
+    <div id="stars">☆☆☆☆☆</div>
+    <div id="ratingText">اپنے معمولات کا آغاز کریں۔</div>
+    <div class="progress"><div id="progressBar"></div></div>
+    <b id="percentage">0%</b>
+  </div>
+
+  <h2>📝 آج کا نوٹ</h2><textarea id="notes" placeholder="آج کی کوئی خاص بات..."></textarea>
+  <button class="btn-green" onclick="generateReport()">رپورٹ بنائیں</button>
+  <textarea id="output" readonly placeholder="رپورٹ یہاں آئے گی..."></textarea>
+  <button class="btn-orange" onclick="copyReport()">📋 کاپی کریں - واٹس ایپ کے لیے</button>
+  <button class="btn-purple" onclick="generateWeeklyReport()">📊 ہفتہ وار رپورٹ بنائیں</button>
+  <button class="btn-red" onclick="resetForm()">🗑️ فارم صاف کریں</button>
+
+  <div class="credit-box">
+    <p>Created with ♥️ by Abdul Rasheed Zahid</p>
+    <a href="https://sk-1.netlify.app" target="_blank" rel="noopener noreferrer" class="btn-blue">🌐 Visit Website</a>
+  </div>
+</div>
+
+<div class="modal" id="whatsNewModal" onclick="if(event.target===this) closeWhatsNew()">
+  <div class="modal-box">
+    <h2>🔔 نئی اپڈیٹس</h2>
+    <div class="new-item"><b>✨ ورژن 3.0</b><br>• حدیث انٹرنیٹ سے حاصل ہوگی۔<br>• عربی، اردو اور انگریزی متن۔<br>• ہر زبان کے ساتھ کتاب اور حدیث نمبر۔<br>• ہر گھنٹے بعد حدیث تبدیل ہوگی۔</div>
+    <div class="new-item"><b>🟢 رپورٹ</b><br>• واٹس ایپ کے لیے رپورٹ۔<br>• ستارے اور فیصد کے ذریعے کارکردگی۔</div>
+    <div class="new-item"><b>🔥 دیگر سہولیات</b><br>• روزانہ کا ریکارڈ اور مسلسل دن۔<br>• ہفتہ وار رپورٹ۔</div>
+    <h2 class="suggest-heading">💡 آپ کیا نیا چاہتے ہیں؟</h2>
+    <p class="suggest-description">اپنی رائے لکھیں:</p>
+    <textarea id="suggestText" placeholder="مجھے اس ویب سائٹ میں یہ فیچر چاہیے..."></textarea>
+    <input type="text" id="suggestName" placeholder="اپنا نام (اختیاری)" class="suggest-name">
+    <button class="btn-green" onclick="sendSuggestion()">📩 تجویز بھیجیں</button>
+    <button class="close-btn" onclick="closeWhatsNew()">بند کریں</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
